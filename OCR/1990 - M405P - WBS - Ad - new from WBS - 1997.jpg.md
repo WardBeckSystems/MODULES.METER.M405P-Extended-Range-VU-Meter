@@ -1,5 +1,5 @@
 # 1990 - M405P - WBS - Ad - new from WBS - 1997.jpg
-Wiki page: [M405P](../../../PAGES/M405P.md)
+Wiki page: [M405P](../../../../PAGES/M405P.md)
 
 
 - **Year:** 1990 (module estimate (manual_issue))
@@ -57,7 +57,7 @@ WARD-BECK SYSTEMS LTD. 841 Progress Avenue WARD-BECK SYSTEMS LTD _ Scarborough, 
 
 ```json
 {
- "file": "Modules/METER/M405P/1990 - M405P - WBS - Ad - new from WBS - 1997.jpg",
+ "file": "Modules/METER/M405P/MANUALS/1990 - M405P - WBS - Ad - new from WBS - 1997.jpg",
  "sha256": "3f948163367a386a27cd4e05c707c36868679683b783d946ee159ebaf69eddf1",
  "kind": "module",
  "models": [

@@ -1,13 +1,13 @@
-# 1995 - M405P - ITEMIMP(1).TXT (2).docx
-Wiki page: [M405P](../../../PAGES/M405P.md)
+# 1995 - M405P - ITEMIMP(1).TXT.docx
+Wiki page: [M405P](../../../../PAGES/M405P.md)
 
 
 - **Year:** 1995 (found in this file: "Feb 24 95")
 - **Module:** M405P
 - **Category:** METER
 - **Module year estimate:** 1990 — manual_issue "MANUAL ISSUE #5 November 2, 1990" in PUBLIC/Manuals + tech DOCUMENTS/Metering and Monitoring Manuals/M405P manual.pdf
-- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Modules/M648 - Power Supply 2/M405P/ITEMIMP(1).TXT.docx`
-- **SHA-256:** `b25817e1ba1891041e0236dcced31a71bcf715312946115d4bfd9a617d230486`
+- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Modules/M405P (1)/ITEMIMP(1).TXT.docx`
+- **SHA-256:** `fe7c3b182dac7d8ba9e638ac0329a796505035a99e5a845a820659b53f1a5742`
 - **Size:** 129,361 bytes
 - **Pages:** 1
 
@@ -6632,8 +6632,8 @@ Item -  TM3S8                 - Added
 
 ```json
 {
- "file": "Modules/METER/M405P/1995 - M405P - ITEMIMP(1).TXT (2).docx",
- "sha256": "b25817e1ba1891041e0236dcced31a71bcf715312946115d4bfd9a617d230486",
+ "file": "Modules/METER/M405P/MANUALS/1995 - M405P - ITEMIMP(1).TXT.docx",
+ "sha256": "fe7c3b182dac7d8ba9e638ac0329a796505035a99e5a845a820659b53f1a5742",
  "kind": "module",
  "models": [
   "M405P"

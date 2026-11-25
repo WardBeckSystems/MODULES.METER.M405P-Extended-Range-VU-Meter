@@ -1,0 +1,41 @@
+# M405P · Meter
+
+Ward-Beck Systems M405P, 1990|23. Wiki page: [M405P on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M405P.html)
+
+| Folder | What is in it | Files |
+|---|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | electrical drawings: schematics, functional diagrams, component layouts, wiring | 1 |
+| [MECHANICAL/](MECHANICAL/) | front panels, cover plates, metalwork, assemblies; the front panel as vectors | 1 |
+| [PINOUTS/](PINOUTS/) | the RTO-144 connector: connection sheets, connector layouts, rear views | 0 |
+| [MANUALS/](MANUALS/) | manuals, manual pages, price lists, brochures, documents | 60 |
+| [PHOTOS/](PHOTOS/) | photographs of the module | 4 |
+| [SOFTWARE/](SOFTWARE/) | program listings, firmware, the plugin | 0 |
+| [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 2 |
+| [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 15 |
+
+## Photos
+
+_Photographs of the module itself: front, back, inside, racked._
+
+<table>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1HfhIZ-wgPOmMXyWqbX2iuHjmc-DiwvMr/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=1HfhIZ-wgPOmMXyWqbX2iuHjmc-DiwvMr" width="240" alt="1990 - M405P - 1048488_1699621983592711_2418500506659278133_o.jpg"></a><br><sub>1990|23 · 1048488_1699621983592711_2418500506659278133_o</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1AN8yjYCO42Pq5pN6fk7jQfSnIj3r1ZYf/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=1AN8yjYCO42Pq5pN6fk7jQfSnIj3r1ZYf" width="240" alt="1990 - M405P - file (2).jpg"></a><br><sub>1990|23 · file (2)</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1BwC-flCPWnmWIvGlfsH45BwlnM9t9Two/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=1BwC-flCPWnmWIvGlfsH45BwlnM9t9Two" width="240" alt="1990 - M405P - file.jpg"></a><br><sub>1990|23 · file</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1pmXv0AyGiaE5RbRTSHhXnbOdciuEJaZW/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=1pmXv0AyGiaE5RbRTSHhXnbOdciuEJaZW" width="240" alt="1990 - M405P - file.tif"></a><br><sub>1990|23 · file</sub></td></tr>
+</table>
+
+## Manuals and documents
+
+_Manuals and manual pages, price lists, RTO-144 connection sheets, brochures, ads and other document scans._
+
+<table>
+<tr><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1c5TaXPn60SibyMdqkItkriJIl6wWchmg/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=1c5TaXPn60SibyMdqkItkriJIl6wWchmg" width="240" alt="1990 - M405P - WBS - Ad - new from WBS - 1997.jpg"></a><br><sub>1990|23 · WBS - Ad - new from WBS - 1997</sub></td><td align="center" valign="top" width="33%"><a href="https://drive.google.com/file/d/1cta-Khl8Z6NYD-kF25ZJPx4MGef__M60/view" title="Open on Google Drive"><img src="https://drive.google.com/thumbnail?sz=w480&id=1cta-Khl8Z6NYD-kF25ZJPx4MGef__M60" width="240" alt="1990 - M405P - manual.pdf"></a><br><sub>1990|23 · manual</sub></td></tr>
+</table>
+
+## KiCad
+
+_KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the module symbol (`.kicad_sym`) and its PCB projects. Traced schematics are the line work only: redraw with symbols over them._
+
+- [1990 - M405P - manual p15.kicad_sch](KICAD/1990%20-%20M405P%20-%20manual%20p15.kicad_sch)
+- [M405P.kicad_sym](KICAD/M405P.kicad_sym)
+
+---
+Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)

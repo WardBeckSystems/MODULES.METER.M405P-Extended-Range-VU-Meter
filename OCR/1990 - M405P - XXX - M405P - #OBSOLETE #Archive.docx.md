@@ -1,5 +1,5 @@
 # 1990 - M405P - XXX - M405P - #OBSOLETE #Archive.docx
-Wiki page: [M405P](../../../PAGES/M405P.md)
+Wiki page: [M405P](../../../../PAGES/M405P.md)
 
 
 - **Year:** 1990 (module estimate (manual_issue))
@@ -25,7 +25,7 @@ XXX - M405P - #OBSOLETE #Archive
 
 ```json
 {
- "file": "Modules/METER/M405P/1990 - M405P - XXX - M405P - #OBSOLETE #Archive.docx",
+ "file": "Modules/METER/M405P/MANUALS/1990 - M405P - XXX - M405P - #OBSOLETE #Archive.docx",
  "sha256": "a88c53e3e541425188d08174091f3f87f41f0ed4c9ac45bfba5a484b59e51687",
  "kind": "module",
  "models": [
