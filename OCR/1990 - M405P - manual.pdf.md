@@ -25,7 +25,7 @@ Wiki page: [M405P](../../../../PAGES/M405P.md)
 - **Words (OCR):** 9 in 9 lines: WVES · WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS
 - **Title block:** (184, 0)–(294, 351) mm: WBS · WBS · WBS · WBS · WBS · WBS · WBS · WBS
 
-Every curve, box, word and wire group: [1990 - M405P - manual p1 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p1%20(traced).json) (the CAD file: `1990 - M405P - manual p1 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p1 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p1%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p1 (traced).dxf`).
 
 ### Page 2
 
@@ -34,7 +34,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p1 (traced).json](
 - **Outlines:** text 47 rings, 484 straight (579 mm) / 118 curved (162 mm)
 - **Words (OCR):** 3 in 3 lines: M4OSP · PORTABLE EXTENDED RANGE · VU METER
 
-Every curve, box, word and wire group: [1990 - M405P - manual p2 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p2%20(traced).json) (the CAD file: `1990 - M405P - manual p2 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p2 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p2%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p2 (traced).dxf`).
 
 ### Page 3
 
@@ -44,7 +44,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p2 (traced).json](
 - **Words (OCR):** 17 in 11 lines: WARD-BECK · SYSTEMS LTD_ · WBS 841 PAOGRESS AVENUE SCARBOROUGH, ONTARIO M1A 2x4 · FAX: 416/438-3865 · TELEPHONE: 416/438-6550 · M4OSP · PORTABLE EXTENDED RANGER · VU METER · MANUAL ISSUE #5 · Nove mber 1990 · MW9OOo1/M4O5P.WP
 - **Title block:** (46, 64)–(282, 418) mm: WARD-BECK · SYSTEMS LTD_ · WBS 841 PAOGRESS AVENUE SCARBOROUGH, ONTARIO M1A 2x4 · FAX: 416/438-3865 · TELEPHONE: 416/438-6550 · M4OSP · PORTABLE EXTENDED RANGER · VU METER · MANUAL ISSUE #5 · Nove mbe
 
-Every curve, box, word and wire group: [1990 - M405P - manual p3 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p3%20(traced).json) (the CAD file: `1990 - M405P - manual p3 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p3 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p3%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p3 (traced).dxf`).
 
 ### Page 4
 
@@ -54,7 +54,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p3 (traced).json](
 - **Words (OCR):** 30 in 27 lines: WARD-BECK · SYSTEMS LTD_ · TABLE QFCONTENTS · MAOSP PORTABLE_EXTENDED RANGE_YU_METER · SECTION · PAGE · Warranty · Technical Data · 1-1 · General · 2-1 · Circuit Description
 - **Title block:** (23, 391)–(150, 416) mm: WARD-BECK · SYSTEMS LTD_
 
-Every curve, box, word and wire group: [1990 - M405P - manual p4 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p4%20(traced).json) (the CAD file: `1990 - M405P - manual p4 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p4 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p4%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p4 (traced).dxf`).
 
 ### Page 5
 
@@ -64,7 +64,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p4 (traced).json](
 - **Words (OCR):** 44 in 37 lines: WARD-BECK SYSTEMS · WARRANTY · All Ward-Beck Systems Ltd , products are warranted against defective materials and workmanship for a period · of one year from the date of shipment_ · Ward-Beck Systems Ltd. · will repair or replace, at its option and without charge, all said products Or parts thereof 
 - **Title block:** (21, 33)–(312, 414) mm: WARD-BECK SYSTEMS · WARRANTY · All Ward-Beck Systems Ltd , products are warranted against defective materials and workmanship for a period · of one year from the date of shipment_ · Ward-Beck Systems 
 
-Every curve, box, word and wire group: [1990 - M405P - manual p5 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p5%20(traced).json) (the CAD file: `1990 - M405P - manual p5 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p5 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p5%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p5 (traced).dxf`).
 
 ### Page 6
 
@@ -74,7 +74,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p5 (traced).json](
 - **Words (OCR):** 44 in 40 lines: WAAD-BECK · systems LTD_ · TECHNICAL DATA · MAOSP PORTABLE EXTENDED RANGE YU METER · Range: · reading: · 30 dBm to +30 dBm in 2 dB steps for · 0 VU · Frequency Response: · +/-0.25 dB from 20 Hz to 20 kHz_ · 330 dB down at 60 Hz with filter in. · Noise:
 - **Title block:** (25, 396)–(131, 420) mm: WAAD-BECK · systems LTD_
 
-Every curve, box, word and wire group: [1990 - M405P - manual p6 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p6%20(traced).json) (the CAD file: `1990 - M405P - manual p6 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p6 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p6%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p6 (traced).dxf`).
 
 ### Page 7
 
@@ -84,7 +84,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p6 (traced).json](
 - **Words (OCR):** 88 in 54 lines: WARD-BECK · SYSTEMS LTD · GENERAL · MAOSP · PORTABLE EXTENDED RANGE_VU METER · The M4OSP Extended Range VU Meter is · The active circuitry utilizes FET devices · battery operated, · portable instrument · to achicve high impedance operation with · designed for the measurement trans- · of
 - **Title block:** (23, 271)–(164, 414) mm: WARD-BECK · SYSTEMS LTD · MAOSP · The M4OSP Extended Range VU Meter is · battery operated, · portable instrument · designed for the measurement trans- · of · mission, noise and VU levels throughout an
 
-Every curve, box, word and wire group: [1990 - M405P - manual p7 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p7%20(traced).json) (the CAD file: `1990 - M405P - manual p7 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p7 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p7%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p7 (traced).dxf`).
 
 ### Page 8
 
@@ -94,7 +94,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p7 (traced).json](
 - **Words (OCR):** 236 in 109 lines: WARD-BECK · SYSTEMS LTD. · CIRCUIT DESCRIPTION · MAOSP PORTABLE EXTENDED RANGE VUMETER · The signal input to the M4OSP Extended The preamplifier output is via capacitor · Range VU Meter may be via binding post CS5. The output amplifier comprises trans- · terminals J2 and J3 or telephone jack Jl_ · i
 - **Title block:** (25, 391)–(152, 416) mm: WARD-BECK · SYSTEMS LTD.
 
-Every curve, box, word and wire group: [1990 - M405P - manual p8 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p8%20(traced).json) (the CAD file: `1990 - M405P - manual p8 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p8 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p8%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p8 (traced).dxf`).
 
 ### Page 9
 
@@ -104,7 +104,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p8 (traced).json](
 - **Words (OCR):** 185 in 109 lines: WARD-BECK SYSTEMS LTD_ · OPERATIONAL_ DESCRIPTION · MAOSP PORTABLE EXTENDED RANGE_YLMETER · (Refer to Front & Rear Layout B405-04-016) · VU Meter · movement: Standard scale, · this output source offers the · capability · movement · complics to ASA VU Meter · driving a 600 ohm line to approxi- · of'
 - **Title block:** (24, 205)–(231, 415) mm: WARD-BECK SYSTEMS LTD_ · OPERATIONAL_ DESCRIPTION · MAOSP PORTABLE EXTENDED RANGE_YLMETER · (Refer to Front & Rear Layout B405-04-016) · VU Meter · movement: Standard scale, · this output source offer
 
-Every curve, box, word and wire group: [1990 - M405P - manual p9 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p9%20(traced).json) (the CAD file: `1990 - M405P - manual p9 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p9 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p9%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p9 (traced).dxf`).
 
 ### Page 10
 
@@ -114,7 +114,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p9 (traced).json](
 - **Words (OCR):** 183 in 80 lines: WARD-BECK SYSTEMS LTD_ · MAINTENANCE · MAUSP PORIABLE EXTENDED RANGE_VU METER · The M4OSP is   designed for dependable, If it is   necessary to · interchange COm- · trouble-free service. However, as with all · ponent to determine the cause Of · fault, · high quality electronic equipment, reg- remove
 - **Title block:** (24, 389)–(151, 415) mm: WARD-BECK SYSTEMS LTD_
 
-Every curve, box, word and wire group: [1990 - M405P - manual p10 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p10%20(traced).json) (the CAD file: `1990 - M405P - manual p10 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p10 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p10%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p10 (traced).dxf`).
 
 ### Page 11
 
@@ -124,7 +124,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p10 (traced).json]
 - **Words (OCR):** 40 in 35 lines: WARD-BECK SYSTEMS LTD · DC VOLTAGE CHARI · MAOSP PORTABLE EXTENDED RANGE VU METER · VE · VB · VC · Q1 · 4.6 · 22 · Q2 · 22.5 · 22
 - **Title block:** (24, 389)–(130, 413) mm: WARD-BECK SYSTEMS LTD
 
-Every curve, box, word and wire group: [1990 - M405P - manual p11 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p11%20(traced).json) (the CAD file: `1990 - M405P - manual p11 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p11 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p11%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p11 (traced).dxf`).
 
 ### Page 12
 
@@ -134,7 +134,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p11 (traced).json]
 - **Words (OCR):** 90 in 84 lines: WARD-BECK · SYSTEMS LTD_ · PARTS LIST · MAOSP PORTABLE EXTENDED RANGE VU_METER · PART · DESCRIPTION · MFG · MFG PARTNUMBER · Battery Alkaline · Capacitor 2.2 uF/250 · Philips · 341-49-225
 - **Title block:** (24, 390)–(131, 415) mm: WARD-BECK · SYSTEMS LTD_
 
-Every curve, box, word and wire group: [1990 - M405P - manual p12 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p12%20(traced).json) (the CAD file: `1990 - M405P - manual p12 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p12 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p12%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p12 (traced).dxf`).
 
 ### Page 13
 
@@ -146,7 +146,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p12 (traced).json]
 - **Words (OCR):** 131 in 121 lines: WARD-BECK SYSTEMS LTD_ · PARTS LIST · MAOSP PORTABLE_EXTENDED RANGE YU METER · PART · DESCRIPTION · MFG · MFG PARTNUMBER · Jack · ADC · PJ-339 · Binding Post; Red · Johnson
 - **Title block:** (15, 169)–(143, 270) mm: WARD-BECK SYSTEMS LTD_ · PARTS LIST · MAOSP PORTABLE_EXTENDED RANGE YU METER · PART · DESCRIPTION · MFG · Jack · ADC · Binding Post; Red · Johnson · Binding Post, Black · Green · Jack · ADC · Jack Mou
 
-Every curve, box, word and wire group: [1990 - M405P - manual p13 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p13%20(traced).json) (the CAD file: `1990 - M405P - manual p13 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p13 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p13%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p13 (traced).dxf`).
 
 ### Page 14
 
@@ -156,7 +156,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p13 (traced).json]
 - **Words (OCR):** 54 in 48 lines: WARD-BECK SYSTEMS LTD_ · PARTS LIST · MAOSP PORTABLE EXTENDED RANGE VU METER · PART · DESCRIPTION · MFG · MFG PARTNUMBER · R26 · Resistor 1/4W 5% · IOOK · Philips · CR2S
 - **Title block:** (22, 48)–(245, 413) mm: WARD-BECK SYSTEMS LTD_ · PARTS LIST · MAOSP PORTABLE EXTENDED RANGE VU METER · PART · DESCRIPTION · MFG · R26 · Resistor 1/4W 5% · IOOK · Philips · CR2S · R27 · 75 · R28 · 27K · R29 · 24 · R30 · 24 · 
 
-Every curve, box, word and wire group: [1990 - M405P - manual p14 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p14%20(traced).json) (the CAD file: `1990 - M405P - manual p14 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p14 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p14%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p14 (traced).dxf`).
 
 ### Page 15
 
@@ -170,7 +170,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p14 (traced).json]
 - **Title block:** (356, 31)–(424, 47) mm: WARD-BECK SYSTEMS · M4o5p
 - **Wiring (first pass):** 83 connected wire groups from 684 runs; labelled ends: 320 mm → Kzi <, 10/25, 004; 286 mm → 14448; 74 mm → 27/30, 2.2/250; 71 mm → 10/25; 66 mm → 1542
 
-Every curve, box, word and wire group: [1990 - M405P - manual p15 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p15%20(traced).json) (the CAD file: `1990 - M405P - manual p15 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p15 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p15%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p15 (traced).dxf`).
 
 ### Page 16
 
@@ -182,7 +182,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p15 (traced).json]
 - **Words (OCR):** 37 in 35 lines: 2o 0 · 100 · DB · 10 · MTCH · BDG · MTCH · TEST · 40 · 50 · FILTER · 4PP
 - **Title block:** (254, 15)–(419, 80) mm: 4PP · ISSUE| DATE · REVISION · WARD-BECK   SYSTEMS · WBS · DRN. JRG 8/88 · M405P · ENG · EXTENDED · RANGE VU · METER · CKD_ · LA YOUT · APP · SCALE DISC NO: 240 · ISSUE · 405116 · 405-04-016 · CODE:
 
-Every curve, box, word and wire group: [1990 - M405P - manual p16 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p16%20(traced).json) (the CAD file: `1990 - M405P - manual p16 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p16 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p16%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p16 (traced).dxf`).
 
 ### Page 17
 
@@ -194,7 +194,7 @@ Every curve, box, word and wire group: [1990 - M405P - manual p16 (traced).json]
 - **Words (OCR):** 31 in 29 lines: 2N401 · ZNSOD7 · Doox · 49 · ZN_LDI · 245007 · 2N-01 · cic · cs 22/35 · 22/35 · R9 18k · 22k
 - **Title block:** (340, 35)–(430, 51) mm: WBS WAAD-BECK SYSTEMS
 
-Every curve, box, word and wire group: [1990 - M405P - manual p17 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p17%20(traced).json) (the CAD file: `1990 - M405P - manual p17 (traced).dxf`).
+Every curve, box, word and wire group: [1990 - M405P - manual p17 (traced).json](../MANUALS/1990%20-%20M405P%20-%20manual%20p17%20%28traced%29.json) (the CAD file: `1990 - M405P - manual p17 (traced).dxf`).
 
 ## Full text
 
