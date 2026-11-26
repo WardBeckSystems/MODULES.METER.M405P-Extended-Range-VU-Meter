@@ -1,0 +1,67 @@
+{
+ "drawing": "Modules/METER/M405P/MANUALS/1990 - M405P - manual.pdf",
+ "page": 3,
+ "version": 1,
+ "trace": "_traces/7bb6492d06f6775f-p3.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "3", "pages": "17"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [4.3, 6.5, 332.9, 417.6],
+ "outlines": {
+  "line": {"rings": 12, "straight": {"n": 637, "mm": 2778.5}, "curved": {"n": 36, "mm": 63.2}},
+  "text": {"rings": 257, "straight": {"n": 2207, "mm": 3266.3}, "curved": {"n": 484, "mm": 756.1}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 17,
+  "lines": [
+   {"mm": [118.5, 398.6, 190.2, 408.1], "text": "WARD-BECK"},
+   {"mm": [194.3, 398.6, 280.0, 408.9], "text": "SYSTEMS LTD_"},
+   {"mm": [52.9, 389.7, 281.5, 404.3], "text": "WBS 841 PAOGRESS AVENUE SCARBOROUGH, ONTARIO M1A 2x4"},
+   {"mm": [119.0, 387.8, 168.0, 393.3], "text": "FAX: 416/438-3865"},
+   {"mm": [210.3, 388.4, 282.2, 393.2], "text": "TELEPHONE: 416/438-6550"},
+   {"mm": [154.2, 243.1, 180.5, 251.3], "text": "M4OSP"},
+   {"mm": [101.9, 226.7, 233.0, 235.3], "text": "PORTABLE EXTENDED RANGER"},
+   {"mm": [144.7, 211.2, 189.8, 219.8], "text": "VU METER"},
+   {"mm": [215.3, 72.3, 275.7, 79.3], "text": "MANUAL ISSUE #5"},
+   {"mm": [215.3, 60.5, 265.6, 67.1], "text": "Nove mber 1990"},
+   {"mm": [45.6, 16.4, 93.5, 21.7], "text": "MW9OOo1/M4O5P.WP"}
+  ]
+ },
+ "title_block": {
+  "mm": [46.2, 63.7, 282.4, 417.5],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK",
+   "SYSTEMS LTD_",
+   "WBS 841 PAOGRESS AVENUE SCARBOROUGH, ONTARIO M1A 2x4",
+   "FAX: 416/438-3865",
+   "TELEPHONE: 416/438-6550",
+   "M4OSP",
+   "PORTABLE EXTENDED RANGER",
+   "VU METER",
+   "MANUAL ISSUE #5",
+   "Nove mber 1990"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 4–333 mm across, 6–418 mm up",
+  "- **Outlines:** line 12 rings, 637 straight (2,778 mm) / 36 curved (63.2 mm); text 257 rings, 2,207 straight (3,266 mm) / 484 curved (756 mm)",
+  "- **Words (OCR):** 17 in 11 lines: WARD-BECK · SYSTEMS LTD_ · WBS 841 PAOGRESS AVENUE SCARBOROUGH, ONTARIO M1A 2x4 · FAX: 416/438-3865 · TELEPHONE: 416/438-6550 · M4OSP · PORTABLE EXTENDED RANGER · VU METER · MANUAL ISSUE #5 · Nove mber 1990 · MW9OOo1/M4O5P.WP",
+  "- **Title block:** (46, 64)–(282, 418) mm: WARD-BECK · SYSTEMS LTD_ · WBS 841 PAOGRESS AVENUE SCARBOROUGH, ONTARIO M1A 2x4 · FAX: 416/438-3865 · TELEPHONE: 416/438-6550 · M4OSP · PORTABLE EXTENDED RANGER · VU METER · MANUAL ISSUE #5 · Nove mbe"
+ ]
+}

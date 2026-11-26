@@ -1,0 +1,68 @@
+{
+ "drawing": "Modules/METER/M405P/MANUALS/1990 - M405P - manual.pdf",
+ "page": 4,
+ "version": 1,
+ "trace": "_traces/7bb6492d06f6775f-p4.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "4", "pages": "17"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [3.9, 22.7, 331.8, 414.5],
+ "outlines": {
+  "line": {"rings": 17, "straight": {"n": 706, "mm": 2528.4}, "curved": {"n": 74, "mm": 121.3}},
+  "text": {"rings": 431, "straight": {"n": 3402, "mm": 4366.6}, "curved": {"n": 998, "mm": 1453.9}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 30,
+  "lines": [
+   {"mm": [30.0, 399.4, 80.5, 407.3], "text": "WARD-BECK"},
+   {"mm": [83.1, 399.4, 143.1, 407.6], "text": "SYSTEMS LTD_"},
+   {"mm": [132.8, 371.6, 202.3, 379.2], "text": "TABLE QFCONTENTS"},
+   {"mm": [90.7, 360.1, 244.4, 368.0], "text": "MAOSP PORTABLE_EXTENDED RANGE_YU_METER"},
+   {"mm": [45.8, 336.8, 75.6, 343.8], "text": "SECTION"},
+   {"mm": [235.3, 335.7, 254.3, 342.2], "text": "PAGE"},
+   {"mm": [77.9, 312.0, 105.1, 319.2], "text": "Warranty"},
+   {"mm": [77.5, 306.6, 122.0, 313.8], "text": "Technical Data"},
+   {"mm": [236.2, 306.4, 244.2, 311.6], "text": "1-1"},
+   {"mm": [77.7, 301.2, 101.5, 307.7], "text": "General"},
+   {"mm": [235.3, 300.1, 244.6, 306.6], "text": "2-1"},
+   {"mm": [77.7, 294.7, 133.4, 301.7], "text": "Circuit Description"},
+   {"mm": [235.1, 287.4, 245.3, 300.3], "text": "4-1"},
+   {"mm": [77.7, 288.2, 146.4, 295.9], "text": "Operational Description"},
+   {"mm": [77.7, 282.8, 114.4, 289.3], "text": "Maintenance"},
+   {"mm": [235.3, 281.7, 244.6, 288.2], "text": "5-1"},
+   {"mm": [77.7, 275.5, 130.6, 284.1], "text": "DC Voltage Chart"},
+   {"mm": [235.5, 276.6, 244.8, 281.8], "text": "6-1"},
+   {"mm": [77.9, 271.2, 106.4, 276.7], "text": "Parts List"},
+   {"mm": [235.3, 269.9, 264.3, 276.4], "text": "7-1 to 7-3"},
+   {"mm": [77.7, 258.0, 106.9, 265.0], "text": "Drawings:"},
+   {"mm": [77.1, 247.0, 132.6, 253.7], "text": "M4OSP Schematic"},
+   {"mm": [235.3, 245.7, 273.1, 252.2], "text": "B 405-02-016"},
+   {"mm": [77.1, 239.4, 165.8, 247.9], "text": "M4OSP Front & Rear Layout"},
+   {"mm": [235.3, 239.9, 273.1, 246.3], "text": "B 405-04-016"},
+   {"mm": [77.1, 233.4, 172.1, 241.5], "text": "SA142-1 PCB Component Layout"},
+   {"mm": [235.8, 233.6, 272.5, 240.1], "text": "B 142-06-002"}
+  ]
+ },
+ "title_block": {"mm": [23.3, 390.8, 149.7, 416.2], "from": "title-block words (training set)", "text": ["WARD-BECK", "SYSTEMS LTD_"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 4–332 mm across, 23–414 mm up",
+  "- **Outlines:** line 17 rings, 706 straight (2,528 mm) / 74 curved (121 mm); text 431 rings, 3,402 straight (4,367 mm) / 998 curved (1,454 mm)",
+  "- **Words (OCR):** 30 in 27 lines: WARD-BECK · SYSTEMS LTD_ · TABLE QFCONTENTS · MAOSP PORTABLE_EXTENDED RANGE_YU_METER · SECTION · PAGE · Warranty · Technical Data · 1-1 · General · 2-1 · Circuit Description",
+  "- **Title block:** (23, 391)–(150, 416) mm: WARD-BECK · SYSTEMS LTD_"
+ ]
+}

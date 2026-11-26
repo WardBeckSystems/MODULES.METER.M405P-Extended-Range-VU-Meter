@@ -1,0 +1,101 @@
+{
+ "drawing": "Modules/METER/M405P/MANUALS/1990 - M405P - manual.pdf",
+ "page": 17,
+ "version": 1,
+ "trace": "_traces/7bb6492d06f6775f-p17.svg",
+ "sheet": {
+  "number": "B 142-06-002",
+  "title": "",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1295],
+  "mm": [431.8, 279.6],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "17", "pages": "17"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [1.5, 0.2, 431.8, 279.0],
+ "outlines": {
+  "line": {"rings": 653, "straight": {"n": 3333, "mm": 4714.8}, "curved": {"n": 1108, "mm": 1106.8}},
+  "text": {"rings": 397, "straight": {"n": 2341, "mm": 1999.6}, "curved": {"n": 825, "mm": 849.4}},
+  "tb": {"rings": 3, "straight": {"n": 51, "mm": 97.1}, "curved": {"n": 5, "mm": 4.7}}
+ },
+ "circles": [
+  {"c": [285.0, 143.8], "r": 0.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [256.5, 98.6], "r": 0.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {
+   "mm": [147.0, 93.6, 287.6, 210.3],
+   "w": 140.6,
+   "h": 116.7,
+   "from": "ring",
+   "words": [
+    "ZNSOD7",
+    "2N401",
+    "Doox",
+    "49",
+    "ZN_LDI",
+    "245007",
+    "2N-01",
+    "cs 22/35",
+    "cic",
+    "22/35",
+    "R9 18k",
+    "22k",
+    "0247",
+    "2N3287",
+    "0.0 7",
+    "C6 0.0+7"
+   ]
+  }
+ ],
+ "text": {
+  "words": 31,
+  "lines": [
+   {"mm": [158.0, 191.1, 166.7, 193.2], "text": "2N401"},
+   {"mm": [183.1, 190.6, 192.6, 194.5], "text": "ZNSOD7"},
+   {"mm": [160.8, 182.0, 169.5, 189.4], "text": "Doox"},
+   {"mm": [204.7, 182.0, 211.6, 189.4], "text": "49"},
+   {"mm": [185.2, 171.6, 194.3, 173.8], "text": "ZN_LDI"},
+   {"mm": [158.7, 163.0, 168.0, 165.2], "text": "245007"},
+   {"mm": [159.8, 141.0, 168.4, 143.1], "text": "2N-01"},
+   {"mm": [189.6, 136.9, 195.4, 140.2], "text": "cic"},
+   {"mm": [207.5, 135.8, 220.0, 140.6], "text": "cs 22/35"},
+   {"mm": [188.7, 133.6, 197.3, 137.0], "text": "22/35"},
+   {"mm": [207.5, 130.8, 218.9, 135.6], "text": "R9 18k"},
+   {"mm": [162.8, 121.8, 168.6, 125.1], "text": "22k"},
+   {"mm": [164.9, 118.5, 172.9, 122.4], "text": "0247"},
+   {"mm": [219.1, 117.9, 229.1, 121.5], "text": "2N3287"},
+   {"mm": [164.7, 113.1, 172.5, 116.3], "text": "0.0 7"},
+   {"mm": [160.0, 103.8, 172.9, 108.6], "text": "C6 0.0+7"},
+   {"mm": [183.7, 76.9, 195.6, 81.2], "text": "Notz"},
+   {"mm": [185.5, 73.2, 196.7, 76.5], "text": "XEN"},
+   {"mm": [205.5, 72.3, 221.5, 77.1], "text": "206162"},
+   {"mm": [183.9, 66.5, 203.8, 73.9], "text": "Tn 73"},
+   {"mm": [206.4, 70.0, 215.0, 73.3], "text": "4K3"},
+   {"mm": [348.9, 40.8, 421.2, 45.1], "text": "WBS WAAD-BECK SYSTEMS"},
+   {"mm": [373.3, 30.4, 393.8, 35.2], "text": "SA142-1"},
+   {"mm": [350.0, 26.1, 374.8, 30.9], "text": "EXTENDED"},
+   {"mm": [376.5, 25.7, 417.6, 31.0], "text": "RANGE AMPLIFIER"},
+   {"mm": [359.7, 20.7, 388.4, 25.0], "text": "COMPONENT"},
+   {"mm": [389.9, 20.7, 408.3, 26.0], "text": "LAYOUT"},
+   {"mm": [351.1, 13.2, 379.8, 17.5], "text": "142-06-002"},
+   {"mm": [408.3, 13.2, 421.2, 18.0], "text": "ISS.5"}
+  ]
+ },
+ "title_block": {"mm": [340.3, 35.2, 429.9, 50.7], "from": "title-block words (training set)", "text": ["WBS WAAD-BECK SYSTEMS"]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** component layout B 142-06-002, size B 432 × 280 mm, 2000 × 1295 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–432 mm across, 0–279 mm up",
+  "- **Outlines:** line 653 rings, 3,333 straight (4,715 mm) / 1,108 curved (1,107 mm); text 397 rings, 2,341 straight (2,000 mm) / 825 curved (849 mm); tb 3 rings, 51 straight (97.1 mm) / 5 curved (4.7 mm)",
+  "- **Circles and arcs:** 2 circles, 0 arcs; largest r 0.9 @ (285.0, 143.8), r 0.9 @ (256.5, 98.6)",
+  "- **Closed boxes:** 1; named: ZNSOD7 2N401 Doox 49 ZN_LDI 245007 2N-01",
+  "- **Words (OCR):** 31 in 29 lines: 2N401 · ZNSOD7 · Doox · 49 · ZN_LDI · 245007 · 2N-01 · cic · cs 22/35 · 22/35 · R9 18k · 22k",
+  "- **Title block:** (340, 35)–(430, 51) mm: WBS WAAD-BECK SYSTEMS"
+ ]
+}

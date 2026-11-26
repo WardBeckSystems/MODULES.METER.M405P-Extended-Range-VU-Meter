@@ -1,0 +1,39 @@
+{
+ "drawing": "Modules/METER/M405P/MANUALS/1990 - M405P - manual.pdf",
+ "page": 2,
+ "version": 1,
+ "trace": "_traces/7bb6492d06f6775f-p2.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "2", "pages": "17"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [190.9, 85.0, 285.7, 102.3],
+ "outlines": {"text": {"rings": 47, "straight": {"n": 484, "mm": 578.6}, "curved": {"n": 118, "mm": 161.6}}},
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 3,
+  "lines": [
+   {"mm": [228.2, 96.7, 248.1, 103.2], "text": "M4OSP"},
+   {"mm": [189.1, 90.2, 286.5, 97.0], "text": "PORTABLE EXTENDED RANGE"},
+   {"mm": [221.3, 83.8, 255.4, 90.2], "text": "VU METER"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 191–286 mm across, 85–102 mm up",
+  "- **Outlines:** text 47 rings, 484 straight (579 mm) / 118 curved (162 mm)",
+  "- **Words (OCR):** 3 in 3 lines: M4OSP · PORTABLE EXTENDED RANGE · VU METER"
+ ]
+}

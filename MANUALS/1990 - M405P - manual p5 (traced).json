@@ -1,0 +1,135 @@
+{
+ "drawing": "Modules/METER/M405P/MANUALS/1990 - M405P - manual.pdf",
+ "page": 5,
+ "version": 1,
+ "trace": "_traces/7bb6492d06f6775f-p5.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "5", "pages": "17"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [28.7, 10.3, 304.2, 403.7],
+ "outlines": {
+  "text": {"rings": 2357, "straight": {"n": 19092, "mm": 19501.1}, "curved": {"n": 5638, "mm": 8251.9}},
+  "tb": {"rings": 33, "straight": {"n": 537, "mm": 2530.9}, "curved": {"n": 54, "mm": 88.0}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 44,
+  "lines": [
+   {"mm": [217.8, 395.3, 305.3, 405.1], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [140.6, 361.4, 192.4, 371.0], "text": "WARRANTY"},
+   {
+    "mm": [28.5, 299.7, 303.6, 308.5],
+    "text": "All Ward-Beck Systems Ltd , products are warranted against defective materials and workmanship for a period"
+   },
+   {"mm": [28.1, 293.2, 127.4, 301.3], "text": "of one year from the date of shipment_"},
+   {"mm": [28.1, 280.2, 88.5, 287.7], "text": "Ward-Beck Systems Ltd."},
+   {"mm": [91.1, 279.8, 304.2, 288.7], "text": "will repair or replace, at its option and without charge, all said products Or parts thereof"},
+   {"mm": [28.1, 273.3, 122.6, 281.5], "text": "which upon factory inspection prove"},
+   {"mm": [122.4, 273.3, 270.3, 282.2], "text": "to be defective during the warranty period, provided that:"},
+   {"mm": [47.9, 260.2, 237.3, 268.6], "text": "1) the original serial numbers are intact and have not been tampered with _"},
+   {"mm": [47.9, 247.0, 283.7, 255.9], "text": "2) the purchaser shall return any equipment Or parts thereof to Ward-Beck Systems Ltd,, only"},
+   {"mm": [54.4, 240.7, 208.8, 249.4], "text": "after obtaining prior authorization and shipping instructions"},
+   {"mm": [208.8, 240.7, 284.3, 249.6], "text": "from the factory (Ward-Beck"},
+   {"mm": [55.1, 234.3, 87.4, 241.2], "text": "Systems Ltd."},
+   {"mm": [89.0, 234.3, 283.7, 242.6], "text": "reserves the right to inspect O repair equipment on the purchaser'$ premises) , and"},
+   {
+    "mm": [47.9, 220.6, 283.7, 229.3],
+    "text": "3) the purchaser assumes the obligation for all expenses incurred in connection with the ship-"
+   },
+   {"mm": [55.1, 213.7, 232.5, 222.4], "text": "ping and return of such goods, once authorization has been obtained."},
+   {"mm": [28.1, 201.0, 268.1, 209.9], "text": "This warranty does not cover items normally considered expendable, such aS fuses and lamps"},
+   {
+    "mm": [28.1, 187.8, 303.8, 196.5],
+    "text": "This warranty does not cover damages caused by misuse, accident, neglect, unauthorized alteration, repair by"
+   },
+   {"mm": [28.1, 181.4, 97.4, 189.5], "text": "unauthorized personnel, or"},
+   {"mm": [98.0, 181.1, 242.9, 189.5], "text": "damage caused by act of God, or Civil insurrection ."},
+   {"mm": [177.3, 182.7, 188.0, 187.9], "text": "war"},
+   {
+    "mm": [28.1, 168.2, 303.8, 176.6],
+    "text": "In no event shall Ward-Beck Systems Ltd,, be liable for consequential damages. Ward-Beck Systems Ltd  , shall"
+   },
+   {"mm": [28.1, 161.9, 221.3, 169.6], "text": "have the right to final determination aS to the applicability of this warranty"},
+   {
+    "mm": [28.3, 147.7, 302.5, 157.8],
+    "text": "Ward-Beck Systems Ltd ,, reserves the right, at any time and without notice, to make changes in its equipment,"
+   },
+   {"mm": [27.9, 141.6, 269.4, 150.0], "text": "components, specifications, or designs, as may be warranted by progress in state-of-the-art O"},
+   {"mm": [269.0, 141.4, 299.5, 152.0], "text": "technology:"},
+   {"mm": [28.5, 129.1, 158.0, 136.5], "text": "Ward-Beck Systems Ltd. , reserves the right to make"},
+   {"mm": [156.7, 128.2, 304.0, 138.1], "text": "design changes , additions to, and improvements in its prO-"},
+   {"mm": [27.9, 122.4, 249.4, 130.8], "text": "ducts , without obligation to instali suci revisions in products previously manufactured_"},
+   {"mm": [240.5, 108.8, 304.6, 119.1], "text": "including the warranties"},
+   {"mm": [28.5, 109.2, 241.2, 117.4], "text": "The warranty set forth herein is in lieu of all other warranties expressed or implied,"},
+   {"mm": [28.1, 102.6, 105.1, 110.9], "text": "of merchantability and fitness _"},
+   {"mm": [140.1, 51.6, 196.7, 67.9], "text": "WBS"},
+   {"mm": [135.2, 41.2, 198.6, 47.0], "text": "WARD-BeCK SYSTEMS"},
+   {
+    "mm": [28.5, 23.5, 302.0, 32.4],
+    "text": "841 Progress Avenue, Scarborough, Ontario, Canada MIH 2X4. Tel: (416) 438-6550. Fax: (416) 438-3865."
+   },
+   {"mm": [132.1, 18.4, 199.5, 26.0], "text": "Toll Free 1-800-771-2556"},
+   {"mm": [282.6, 8.9, 304.6, 12.7], "text": "TOW/8905/5M,"}
+  ]
+ },
+ "title_block": {
+  "mm": [21.1, 32.6, 311.9, 413.7],
+  "from": "title-block words (training set)",
+  "text": [
+   "WARD-BECK SYSTEMS",
+   "WARRANTY",
+   "All Ward-Beck Systems Ltd , products are warranted against defective materials and workmanship for a period",
+   "of one year from the date of shipment_",
+   "Ward-Beck Systems Ltd.",
+   "will repair or replace, at its option and without charge, all said products Or parts thereof",
+   "which upon factory inspection prove",
+   "to be defective during the warranty period, provided that:",
+   "1) the original serial numbers are intact and have not been tampered with _",
+   "2) the purchaser shall return any equipment Or parts thereof to Ward-Beck Systems Ltd,, only",
+   "after obtaining prior authorization and shipping instructions",
+   "from the factory (Ward-Beck",
+   "Systems Ltd.",
+   "reserves the right to inspect O repair equipment on the purchaser'$ premises) , and",
+   "3) the purchaser assumes the obligation for all expenses incurred in connection with the ship-",
+   "ping and return of such goods, once authorization has been obtained.",
+   "This warranty does not cover items normally considered expendable, such aS fuses and lamps",
+   "This warranty does not cover damages caused by misuse, accident, neglect, unauthorized alteration, repair by",
+   "unauthorized personnel, or",
+   "damage caused by act of God, or Civil insurrection .",
+   "war",
+   "In no event shall Ward-Beck Systems Ltd,, be liable for consequential damages. Ward-Beck Systems Ltd  , shall",
+   "have the right to final determination aS to the applicability of this warranty",
+   "Ward-Beck Systems Ltd ,, reserves the right, at any time and without notice, to make changes in its equipment,",
+   "components, specifications, or designs, as may be warranted by progress in state-of-the-art O",
+   "technology:",
+   "Ward-Beck Systems Ltd. , reserves the right to make",
+   "design changes , additions to, and improvements in its prO-",
+   "ducts , without obligation to instali suci revisions in products previously manufactured_",
+   "including the warranties",
+   "The warranty set forth herein is in lieu of all other warranties expressed or implied,",
+   "of merchantability and fitness _",
+   "WBS",
+   "WARD-BeCK SYSTEMS"
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 29–304 mm across, 10–404 mm up",
+  "- **Outlines:** text 2,357 rings, 19,092 straight (19,501 mm) / 5,638 curved (8,252 mm); tb 33 rings, 537 straight (2,531 mm) / 54 curved (88.0 mm)",
+  "- **Words (OCR):** 44 in 37 lines: WARD-BECK SYSTEMS · WARRANTY · All Ward-Beck Systems Ltd , products are warranted against defective materials and workmanship for a period · of one year from the date of shipment_ · Ward-Beck Systems Ltd. · will repair or replace, at its option and without charge, all said products Or parts thereof ",
+  "- **Title block:** (21, 33)–(312, 414) mm: WARD-BECK SYSTEMS · WARRANTY · All Ward-Beck Systems Ltd , products are warranted against defective materials and workmanship for a period · of one year from the date of shipment_ · Ward-Beck Systems "
+ ]
+}
