@@ -1,0 +1,174 @@
+{
+ "module": "M405P",
+ "title": "MAOSP PORTABLE EXTENDED RANGE YU METER",
+ "source": {
+  "file": "MANUALS/1990 - M405P - manual.pdf",
+  "page": 6
+ },
+ "ocr_quality": 0.96,
+ "read": "OCR of the technical data sheet; usual OCR slips put right, the rest as read: check against the page",
+ "specifications": [
+  {
+   "name": "Range",
+   "key": "range",
+   "text": "30 dBm to +30 dBm in 2 dB steps for 0 VU reading:",
+   "quantities": [
+    {
+     "value": 30,
+     "unit": "dBm"
+    },
+    {
+     "value": 30,
+     "unit": "dBm"
+    },
+    {
+     "value": 2,
+     "unit": "dB"
+    }
+   ]
+  },
+  {
+   "name": "Frequency response",
+   "key": "frequency_response",
+   "text": "+/-0.25 dB from 20 Hz to 20 kHz_ -30 dB down at 60 Hz with filter in",
+   "quantities": [
+    {
+     "value": 0.25,
+     "unit": "dB",
+     "tolerance": true
+    },
+    {
+     "value": 20,
+     "unit": "Hz"
+    },
+    {
+     "value": 20,
+     "unit": "kHz"
+    },
+    {
+     "value": -30,
+     "unit": "dB"
+    },
+    {
+     "value": 60,
+     "unit": "Hz"
+    }
+   ]
+  },
+  {
+   "name": "Noise",
+   "key": "noise",
+   "text": "Signal to noise ratio better than 50 dB measured from 0 VU meter reading_ Total Harmonic Less than % from 20 Hz to 20 kHz",
+   "quantities": [
+    {
+     "value": 50,
+     "unit": "dB"
+    },
+    {
+     "value": 20,
+     "unit": "Hz"
+    },
+    {
+     "value": 20,
+     "unit": "kHz"
+    }
+   ]
+  },
+  {
+   "name": "Distortion",
+   "key": "distortion",
+   "text": "(measured with any specified input level and at 0 VU output level)"
+  },
+  {
+   "name": "Source impedance",
+   "key": "source_impedance",
+   "text": "150/600 ohms",
+   "quantities": [
+    {
+     "value": 600,
+     "unit": "ohms"
+    }
+   ]
+  },
+  {
+   "name": "Input impedance",
+   "key": "input_impedance",
+   "text": "Selectable, 150/600/20K ohms + /-50 unbalanced, floating above ground."
+  },
+  {
+   "name": "Attenuator Tracking",
+   "key": "attenuator_tracking",
+   "text": "+/-0.25 dB per step (non cumulative)",
+   "quantities": [
+    {
+     "value": 0.25,
+     "unit": "dB",
+     "tolerance": true
+    }
+   ]
+  },
+  {
+   "name": "Meter ballistics",
+   "key": "meter_ballistics",
+   "text": "Complies with ANSI VU meter standards"
+  },
+  {
+   "name": "Headset output",
+   "key": "headset_output",
+   "text": "0 dBm (approx 600 ohms).",
+   "quantities": [
+    {
+     "value": 0,
+     "unit": "dBm"
+    },
+    {
+     "value": 600,
+     "unit": "ohms"
+    }
+   ]
+  },
+  {
+   "name": "More than 40 hrs",
+   "key": "more_than_40_hrs",
+   "text": "continuous use_ Typically 30 days at 2 hrs: per day intermittent use."
+  },
+  {
+   "name": "Dimensions",
+   "key": "dimensions",
+   "text": "5.00\" wide x 9.00\" high x 5.00\" deep (12Smm x 225mm 125mm)",
+   "quantities": [
+    {
+     "value": 5,
+     "unit": "\""
+    },
+    {
+     "value": 9,
+     "unit": "\""
+    },
+    {
+     "value": 5,
+     "unit": "\""
+    },
+    {
+     "value": 225,
+     "unit": "mm"
+    },
+    {
+     "value": 125,
+     "unit": "mm"
+    }
+   ]
+  },
+  {
+   "name": "Weight",
+   "key": "weight",
+   "text": "7 Ibs. (3 kg) net.",
+   "quantities": [
+    {
+     "value": 3,
+     "unit": "kg"
+    }
+   ]
+  }
+ ]
+}

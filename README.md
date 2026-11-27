@@ -13,6 +13,31 @@ Ward-Beck Systems M405P, 1990|23. Wiki page: [M405P on WBSps.ca](https://wardbec
 | [KICAD/](KICAD/) | KiCad schematics traced from the drawings, the symbol, PCB projects | 2 |
 | [OCR/](OCR/) | the note of every file: date, origin, title block, OCR text | 15 |
 
+<!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
+
+**On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
+
+## Specifications
+
+From the technical data sheet: [1990 - M405P - manual.pdf](MANUALS/1990%20-%20M405P%20-%20manual.pdf) page 6 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
+
+| | |
+|---|---|
+| **Range** | 30 dBm to +30 dBm in 2 dB steps for 0 VU reading: |
+| **Frequency response** | +/-0.25 dB from 20 Hz to 20 kHz_ -30 dB down at 60 Hz with filter in |
+| **Noise** | Signal to noise ratio better than 50 dB measured from 0 VU meter reading_ Total Harmonic Less than % from 20 Hz to 20 kHz |
+| **Distortion** | (measured with any specified input level and at 0 VU output level) |
+| **Source impedance** | 150/600 ohms |
+| **Input impedance** | Selectable, 150/600/20K ohms + /-50 unbalanced, floating above ground. |
+| **Attenuator Tracking** | +/-0.25 dB per step (non cumulative) |
+| **Meter ballistics** | Complies with ANSI VU meter standards |
+| **Headset output** | 0 dBm (approx 600 ohms). |
+| **More than 40 hrs** | continuous use_ Typically 30 days at 2 hrs: per day intermittent use. |
+| **Dimensions** | 5.00&quot; wide x 9.00&quot; high x 5.00&quot; deep (12Smm x 225mm 125mm) |
+| **Weight** | 7 Ibs. (3 kg) net. |
+
+<!-- /module data -->
+
 ## Photos
 
 _Photographs of the module itself: front, back, inside, racked._
