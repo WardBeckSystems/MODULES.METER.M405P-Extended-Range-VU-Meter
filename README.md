@@ -66,5 +66,14 @@ _KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the modu
 
 - [index.html](SOFTWARE/index.html)
 
+## 3-D model
+
+[`MECHANICAL/M405P.stl`](MECHANICAL/M405P.stl) (GitHub turns it in 3-D) · [view, change and generate it on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/2026/stl.html?m=M405P)
+
+- **Size:** 127 × 228.6 mm panel, 127 mm deep, 3.2 mm plate (TECHNICAL DATA: 5.00" wide x 9.00" high x 5.00" deep (12Smm x 225mm 125mm))
+- **From the drawing:** 0 holes and cut-outs, 0 knobs (front panel: `MECHANICAL/M405P - front panel.svg`)
+- no drawing of the front panel: the panel is blank
+- Made by `tools/module_models.py` (→ `MECHANICAL/M405P.model.json`) and `tools/stl/make_stl.mjs` in [WBSps.ca](https://github.com/WardBeckSystems/WBSps.ca); the site makes the same STL from the same JSON.
+
 ---
 Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
