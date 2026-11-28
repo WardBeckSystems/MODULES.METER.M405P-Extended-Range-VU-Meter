@@ -62,10 +62,6 @@ _KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the modu
 - [M405P.kicad_sym](KICAD/M405P.kicad_sym)
 - [index.html](KICAD/index.html)
 
-## Software
-
-- [index.html](SOFTWARE/index.html)
-
 ## 3-D model
 
 [`MECHANICAL/M405P.stl`](MECHANICAL/M405P.stl) (GitHub turns it in 3-D) · [view, change and generate it on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/2026/stl.html?m=M405P)
