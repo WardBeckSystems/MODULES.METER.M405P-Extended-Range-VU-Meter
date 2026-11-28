@@ -1,6 +1,6 @@
 # M405P Extended Range VU Meter · Meter
 
-Ward-Beck Systems M405P, 1990|23. Wiki page: [M405P on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M405P.html)
+Ward-Beck Systems M405P, 1990|23. Wiki page: [M405P on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.METER.M405P-Extended-Range-VU-Meter/)
 
 | Folder | What is in it | Files |
 |---|---|---|

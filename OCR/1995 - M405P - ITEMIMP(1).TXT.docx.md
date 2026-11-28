@@ -1,5 +1,5 @@
 # 1995 - M405P - ITEMIMP(1).TXT.docx
-Wiki page: [M405P](../../../../PAGES/M405P.md)
+Wiki page: [M405P](../)
 
 
 - **Year:** 1995 (found in this file: "Feb 24 95")

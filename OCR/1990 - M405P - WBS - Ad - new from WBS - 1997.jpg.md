@@ -1,5 +1,5 @@
 # 1990 - M405P - WBS - Ad - new from WBS - 1997.jpg
-Wiki page: [M405P](../../../../PAGES/M405P.md)
+Wiki page: [M405P](../)
 
 
 - **Year:** 1990 (module estimate (manual_issue))

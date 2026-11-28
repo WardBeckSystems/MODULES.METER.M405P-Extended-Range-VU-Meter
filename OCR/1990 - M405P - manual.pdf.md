@@ -1,5 +1,5 @@
 # 1990 - M405P - manual.pdf
-Wiki page: [M405P](../../../../PAGES/M405P.md)
+Wiki page: [M405P](../)
 
 
 - **Year:** 1990 (found in this file: "MANUAL ISSUE #5 November 2, 1990")
