@@ -17,6 +17,6 @@ Gold M405P Extended Range VU Meter.
 
 This is a vintage but unused piece of fully functional equipment.
 
-![M405P - Extended Range VU Meter - 28375728 - 01.jpg](<M405P - Extended Range VU Meter - 28375728 - 01.jpg>)
-![M405P - Extended Range VU Meter - 28375728 - 02.jpg](<M405P - Extended Range VU Meter - 28375728 - 02.jpg>)
-![M405P - Extended Range VU Meter - 28375728 - 03.jpg](<M405P - Extended Range VU Meter - 28375728 - 03.jpg>)
+![M405P - Extended Range VU Meter - 28375728 - 01.jpg](<28375728 - 01.jpg>)
+![M405P - Extended Range VU Meter - 28375728 - 02.jpg](<28375728 - 02.jpg>)
+![M405P - Extended Range VU Meter - 28375728 - 03.jpg](<28375728 - 03.jpg>)
