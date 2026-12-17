@@ -17,6 +17,8 @@ Ward-Beck Systems M405P, 1990|23. Wiki page: [M405P on WBSps.ca](https://wardbec
 
 **For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1990 - M405P - manual.pdf](MANUALS/1990%20-%20M405P%20-%20manual.pdf) page 6 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
